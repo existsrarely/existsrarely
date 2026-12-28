@@ -90,21 +90,19 @@ Open To:
 
 ## 🚀 Featured Projects
 
-<details open>
-<summary><b>🔮 Delivia</b></summary>
-<br/>
+### 🛒 Ask First — Safe Shop Agent
+A safe shopping-agent prototype: type a product and budget, it compares sample listings, explains its pick, and **stops for your approval before any payment step**. Demo only — products/prices are made up, there is no payment code and no order is sent. Ranking is a transparent rule, not a hidden AI model.
+[View repo](https://github.com/existsrarely/safe-shop-agent)
 
-Delivia reimagines food delivery for people on the move — instead of delivering to a fixed address, it delivers directly to a **moving vehicle**, tracking the car in real time and coordinating handoff with the delivery rider on the fly.
+### 🤖 AgentDesk AI
+Visual AI-agent workflow builder that runs locally. Built-in Planner, Hook Writer, Summarizer and Study Coach agents, a REST API, and an offline demo mode that needs no API key. Zero dependencies, tests included, MIT.
+[View repo](https://github.com/existsrarely/agentdesk-ai)
 
-The core engineering challenge is real-time coordination — continuously tracking a moving target and dynamically re-routing the delivery rider to intercept it, rather than the traditional fixed drop-off model.
+### 🛣️ Delivia
+Route-matched food delivery prototype for highway travellers: restaurants along the forward route, prep time synced to vehicle ETA, and hand-off **only at safe pull-over points — never to a moving vehicle**. Built by Team VisionX for Smart India Hackathon 2026 (PS 26205); reached university-level selection.
+[View repo](https://github.com/existsrarely/Delivia)
 
-[View Repo](https://github.com/existsrarely/delivia)
-
-</details>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+Feedback on any of these is welcome — open an issue in the repo with what worked or broke.
 
 ## 🏆 Achievements
 
