@@ -31,7 +31,7 @@
 
 ## 🪐 About Me
 
-I'm a **B.Tech student specializing in AI/ML**, building systems that sit at the intersection of **software engineering rigor** and **applied artificial intelligence**. I like turning messy, real-world problems into clean, working software — with a product mindset that never loses sight of the person on the other end of the screen.
+I'm a **Full Stack Dev specializing in AI/ML**, building systems that sit at the intersection of **software engineering rigor** and **applied artificial intelligence**. I like turning messy, real-world problems into clean, working software — with a product mindset that never loses sight of the person on the other end of the screen.
 
 - 🧠 Deep focus on **AI/ML systems** — from model training to practical inference pipelines
 - 🏗️ **Full-stack development** — designing and building projects end-to-end
