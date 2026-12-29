@@ -90,6 +90,10 @@ Open To:
 
 ## 🚀 Featured Projects
 
+### 🎓 Student Agent Skills
+Five plain-text skills for an AI agent: hint-first DSA tutor, notes maker with self-test questions, resume checker that never invents achievements, LinkedIn post writer and GitHub README writer. Each has steps, an example and safety rules. MIT.
+[View repo](https://github.com/existsrarely/student-agent-skills)
+
 ### 🛒 Ask First — Safe Shop Agent
 A safe shopping-agent prototype: type a product and budget, it compares sample listings, explains its pick, and **stops for your approval before any payment step**. Demo only — products/prices are made up, there is no payment code and no order is sent. Ranking is a transparent rule, not a hidden AI model.
 [View repo](https://github.com/existsrarely/safe-shop-agent)
@@ -102,9 +106,6 @@ Visual AI-agent workflow builder that runs locally. Built-in Planner, Hook Write
 Route-matched food delivery prototype for highway travellers: restaurants along the forward route, prep time synced to vehicle ETA, and hand-off **only at safe pull-over points — never to a moving vehicle**. Built by Team VisionX for Smart India Hackathon 2026 (PS 26205); reached university-level selection.
 [View repo](https://github.com/existsrarely/Delivia)
 
-### 🎓 Student Agent Skills
-Five plain-text skills for an AI agent: hint-first DSA tutor, notes maker with self-test questions, resume checker that never invents achievements, LinkedIn post writer and GitHub README writer. Each has steps, an example and safety rules. MIT.
-[View repo](https://github.com/existsrarely/student-agent-skills)
 
 Feedback on any of these is welcome — open an issue in the repo with what worked or broke.
 
